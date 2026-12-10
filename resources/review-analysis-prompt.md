@@ -46,3 +46,6 @@ DATA:
 Ещё материал: [исследование товарной ниши с ИИ](https://yakarta.pro/blog/poisk-tovarnoy-nishi-s-ii/).
 
 Автор: [Yakarta.Pro](https://yakarta.pro/).
+
+
+Дополнение для чтения: [Как проверять выводы ИИ при анализе отзывов](https://telegra.ph/Kak-analizirovat-otzyvy-s-pomoshchyu-II-i-proveryat-chto-model-ne-pridumala-vyvody-12-10).
