@@ -33,3 +33,6 @@
 Продолжение: [клиентская и серверная валидация формы](https://yakarta.pro/blog/form-validation/) и [интеграция сайта с CRM](https://yakarta.pro/blog/crm-integration/).
 
 Автор: [Yakarta.Pro](https://yakarta.pro/).
+
+
+Дополнение для чтения: [Короткая версия: пять мест, где теряется заявка](https://telegra.ph/Zayavka-na-sajte-otpravlena-a-v-CRM-pusto-pyat-mest-gde-iskat-poteryu-12-10).
